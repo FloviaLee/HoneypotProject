@@ -85,6 +85,10 @@ One simulation with an empty log produces:
 - 1 unique IP address
 - 100% denial rate
 
+Note: If you manually test the login page before running the simulator, the total will increase to 21 attempts. The number of unique usernames and passwords may also increase depending on the credentials entered.
+
+Additional simulations will append 20 new login attempts to the existing log file.
+
 ## Security Features
 
 - Password protection using HMAC-SHA-256.
