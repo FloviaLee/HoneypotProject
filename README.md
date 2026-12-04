@@ -110,3 +110,6 @@ rm -f *.class attempts.csv secret.key
 ```
 
 Always stop the server before deleting generated files.
+
+## AI Disclosure
+AI was used to assist with project development, code generation, and debugging. The implementation was compiled and tested locally to verify its functionality and security features.
